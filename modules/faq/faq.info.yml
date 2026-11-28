@@ -1,7 +1,7 @@
 name: 'Frequently Asked Questions'
 type: module
 description: 'Manages configuration of questions for a FAQ page.'
-core_version_requirement: ^11
+core_version_requirement: ^11 || ^12
 package: Varbase
 dependencies:
   - drupal:node
