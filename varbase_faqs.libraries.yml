@@ -4,3 +4,6 @@ faq-styles:
       css/theme/faq-styles.theme.css: {}
   js:
     js/script.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
